@@ -18,6 +18,7 @@ The Model notifies the Controller when data changes
 * Presenter: contains the view logic for preparing to display
 * Entity: contains basic model objects used by interactor   
 * Router: contains navigation logic for describing which screens to go in which order
+https://www.youtube.com/watch?v=CkylrfKvf1A
 ## MVVM
 * Model
 * View
