@@ -36,3 +36,17 @@ https://www.raywenderlich.com/6733535-ios-mvvm-tutorial-refactoring-from-mvc
 # Clean code principles SOLID
 # Functional programming
 # Observer pattern
+# Atomic & Nonatomic
+## Atomic
+`atomic means only one thread access the variable (static type).`
+`atomic is thread safe.`
+`But it is slow in performance`
+`atomic is the default behavior`
+`Atomic accessors in a non garbage collected environment (i.e. when using retain/release/autorelease) will use a lock to ensure that another thread doesn't interfere with the correct setting/getting of the value.`
+`It is not actually a keyword.`
+## Nonatomic
+`nonatomic means multiple thread access the variable (dynamic type).`
+`nonatomic is thread-unsafe.`
+`But it is fast in performance`
+`nonatomic is NOT default behavior. We need to add the nonatomic keyword in the property attribute.`
+`It may result in unexpected behavior, when two different process (threads) access the same variable at the same time.`
