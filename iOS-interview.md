@@ -1,8 +1,8 @@
 # Architecture patterns
 ## MVC 
-* Model 
-* View 
-* Controller
+* Model: The Model is where your data resides. Things like persistence, model objects, parsers, managers, and networking code live there.
+* View: layer is the face of your app.
+* Controller: 
 
 ## Viper
 * View: Display what it is told by the Presenter and relays what user input back to the Presenter
@@ -15,6 +15,7 @@
 * View
 * Viewmodel
 
+*OOP
 
 # ARC
 # Autolayout
