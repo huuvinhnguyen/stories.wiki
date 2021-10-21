@@ -27,9 +27,10 @@ The Model notifies the Controller when data changes
 
 # ARC
 # Autolayout
-#SwiftUI
+# SwiftUI
 ## compare swiftUI & UIKit
 # IOS life cycle
 # Unit test
 # Review code
 # Clean code principles SOLID
+# Functional programming
