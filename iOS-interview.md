@@ -1,6 +1,10 @@
 # Architecture patterns
 ## MVC 
 * Model: The Model is where your data resides. Things like persistence, model objects, parsers, managers, and networking code live there.
+* * The View informs the Controller when a user interaction takes place
+* * The Controller updates the View when the data changes
+* * The Controller updates the Model when the data changes
+* * The Model notifies the Controller when data changes
 * View: layer is the face of your app.
 * Controller: 
 
