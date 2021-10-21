@@ -28,6 +28,8 @@ https://www.raywenderlich.com/6733535-ios-mvvm-tutorial-refactoring-from-mvc
 
 # ARC
 # Autolayout
+kw: constrains, multiple views,
+https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/index.html
 # SwiftUI
 ## compare swiftUI & UIKit
 # IOS life cycle
