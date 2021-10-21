@@ -36,6 +36,12 @@ https://developer.apple.com/library/archive/documentation/UserExperience/Concept
 # Review code
 # Clean code principles SOLID
 # Functional programming
+* First-Class and Higher-Order Functions
+* In FP languages, functions are first-class citizens. You treat functions like other objects that you can assign to variables.
+
+* Because of this, functions can also accept other functions as parameters or return other functions. Functions that accept or return other functions are called higher-order functions.
+
+* In this section, you’ll work with three of the most common higher-order functions in FP languages: filter, map and reduce.
 # Observer pattern
 https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/8-observer-pattern
 * The subscriber is the “observer” object and receives updates.
