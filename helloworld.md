@@ -26,7 +26,6 @@ https://www.youtube.com/watch?v=CkylrfKvf1A
 https://www.raywenderlich.com/6733535-ios-mvvm-tutorial-refactoring-from-mvc
 *OOP
 
-# ARC
 # Autolayout
 kw: constrains, multiple views,
 https://developer.apple.com/library/archive/documentation/UserExperience/Conceptual/AutolayoutPG/index.html
@@ -52,3 +51,10 @@ https://developer.apple.com/library/archive/documentation/UserExperience/Concept
 `But it is fast in performance`
 `nonatomic is NOT default behavior. We need to add the nonatomic keyword in the property attribute.`
 `It may result in unexpected behavior, when two different process (threads) access the same variable at the same time.`
+# ARC (Automatic Reference Counting)
+## I. What are retain cycles and memory leaks?
+`A memory leak in iOS is when an amount of allocated space in memory cannot be deallocated due to retain cycles. Since Swift uses Automatic Reference Counting (ARC), a retain cycle occurs when two or more objects hold strong references to each other. As a result these objects retain each other in memory because their retain count would never decrement to 0, which would prevent deinit from ever being called and memory from being freed.`
+## Strong, weak, unowned
+* Strong: increase the counting number
+* Weak: not increase the counting number
+* Unowned: not increase the counting number but make sure not nil
