@@ -35,3 +35,4 @@ https://www.raywenderlich.com/6733535-ios-mvvm-tutorial-refactoring-from-mvc
 # Review code
 # Clean code principles SOLID
 # Functional programming
+# Observer pattern
