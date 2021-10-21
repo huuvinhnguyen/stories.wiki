@@ -37,6 +37,10 @@ https://developer.apple.com/library/archive/documentation/UserExperience/Concept
 # Clean code principles SOLID
 # Functional programming
 # Observer pattern
+https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/8-observer-pattern
+* The subscriber is the “observer” object and receives updates.
+* The publisher is the “observable” object and sends updates.
+* The value is the underlying object that’s changed.
 # Atomic & Nonatomic
 ## Atomic
 `atomic means only one thread access the variable (static type).`
