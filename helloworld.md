@@ -41,6 +41,11 @@ https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/8
 * The subscriber is the “observer” object and receives updates.
 * The publisher is the “observable” object and sends updates.
 * The value is the underlying object that’s changed.
+## KVO (key-value observing)
+https://developer.apple.com/documentation/swift/cocoa_design_patterns/using_key-value_observing_in_swift
+## RxSwift
+Reactive programming in Swift is expressed through Observable<Element> interface
+ReactiveX An API for asynchronous programming with observable streams -> reactiveX.io
 # Atomic & Nonatomic
 ## Atomic
 `atomic means only one thread access the variable (static type).`
