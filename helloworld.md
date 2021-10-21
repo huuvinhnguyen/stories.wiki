@@ -22,7 +22,7 @@ The Model notifies the Controller when data changes
 * Model
 * View
 * Viewmodel
-
+https://www.raywenderlich.com/6733535-ios-mvvm-tutorial-refactoring-from-mvc
 *OOP
 
 # ARC
