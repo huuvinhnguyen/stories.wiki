@@ -32,6 +32,7 @@ https://developer.apple.com/library/archive/documentation/UserExperience/Concept
 # SwiftUI
 ## compare swiftUI & UIKit
 # IOS life cycle
+https://developer.apple.com/documentation/uikit/app_and_environment/managing_your_app_s_life_cycle
 # Unit test
 # Review code
 # Clean code principles SOLID
