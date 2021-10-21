@@ -9,3 +9,4 @@
 # IOS life cycle
 # Unit test
 # Review code
+# Clean code principles SOLID
